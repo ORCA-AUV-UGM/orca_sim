@@ -34,6 +34,7 @@ setup(
 
             'qualification_ts_sim = mavpy_sim.mission_qualification.qualification_ts_sim:main',
             'qualification_sim = mavpy_sim.mission_qualification.qualification_sim:main',
+            'final_sim = mavpy_sim.mission_final.final_sim:main',
 
             'attitude_node = mavpy_sim.sensors.attitude_node:main',
             'proximity_sim = mavpy_sim.sensors.proximity_sim:main',

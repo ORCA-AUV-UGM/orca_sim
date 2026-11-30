@@ -5,6 +5,7 @@ camera_sim_qualification = mavpy_sim.camera.camera_sim_qualification:main
 camera_sim_sauvc = mavpy_sim.camera.camera_sim_sauvc:main
 control_bridge = mavpy_sim.control_bridge:main
 depth_sim = mavpy_sim.sensors.depth_sim:main
+final_sim = mavpy_sim.mission_final.final_sim:main
 keyboard = mavpy_sim.keyboard:main
 proximity_sim = mavpy_sim.sensors.proximity_sim:main
 qualification_sim = mavpy_sim.mission_qualification.qualification_sim:main

@@ -1,0 +1,4 @@
+ros2 launch auv_bringup world_sauvc.launch.py mode:=final
+ros2 launch auv_bringup world_sauvc.launch.py mode:=quali qual_lane:=1
+ros2 launch auv_bringup world_sauvc.launch.py mode:=final seed:=42
+ros2 launch auv_bringup world_sauvc.launch.py mode:=final spawn_x:=32 spawn_y:=0 spawn_z:=-1.2

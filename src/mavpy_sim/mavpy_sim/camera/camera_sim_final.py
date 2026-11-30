@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 from orca_msgs_sim.msg import OrcaVision
 
-class CameraSimFinal():
+class CameraSimFinal(Node):
     def __init__(self):
         super().__init__('camera_sim_final')
 

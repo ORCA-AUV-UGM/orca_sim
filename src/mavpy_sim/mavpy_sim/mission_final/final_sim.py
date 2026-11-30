@@ -140,7 +140,7 @@ class FinalSim(Node):
         self.depth = msg.depth
 
     def attitude_cb(self, msg):
-        self.yaw   = msg.initial_deg 
+        self.yaw   = msg.initial_heading
         self.pos_x = msg.initial_x   
         self.pos_y = msg.initial_y
         self.pos_z = msg.initial_z
