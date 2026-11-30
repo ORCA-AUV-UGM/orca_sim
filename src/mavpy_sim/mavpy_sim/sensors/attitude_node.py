@@ -97,9 +97,11 @@ class AttitudeNode(Node):
                     distance = math.hypot(dx, dy)
 
                     self.get_logger().info(
-                        f'\nYaw: {raw_yaw_deg:.1f} deg'
-                        f'\nInitial Heading: {relative_yaw_deg:.1f} deg'
-                        f'\nPosisi lokal x={dx:.2f} m, y={dy:.2f} m'
+                        f'\nRoll: {out.roll_deg:.1f} deg'
+                        f'\nPitch: {out.pitch_deg:.1f} deg'
+                        f'\nYaw: {out.yaw_deg:.1f} deg'
+                        f'\nInitial Heading: {out.initial_heading:.1f} deg'
+                        f'\nPosisi lokal: x={dx:.2f} m, y={dy:.2f} m\n'
                     )
                 else:
                     self.get_logger().warning('Belum menerima LOCAL_POSITION_NED dari Pixhawk')
